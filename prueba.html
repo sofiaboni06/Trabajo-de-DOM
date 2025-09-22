@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba DOM desde cero</title>
+</head>
+<body>
+  <h1 id="titulo">¡Hola, DOM!</h1>
+  <button id="btnCambiar">Cambiar texto</button>
+  <script>
+    // Cambia el texto del título al hacer clic en el botón
+    document.getElementById('btnCambiar').onclick = function() {
+      document.getElementById('titulo').textContent = '¡Texto cambiado!';
+    };
+  </script>
+</body>
+</html>
