@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejercicio 5 </title>
+  <link rel="stylesheet" href="styless5.css" />
+</head>
+<body>
+  <header class="navbar small">
+    <div class="logo">DOM</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Volver al Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="card glass-panel">
+      <h2 class="titulo">Ejercicio 5 — Manejo de Eventos</h2>
+
+      <div class="controls">
+        <button id="clickMe" class="glass-btn">ClickMe</button>
+        <button id="removeEvent" class="glass-btn">Remover evento ClickMe</button>
+        <button id="addEvent" class="glass-btn">Agregar evento ClickMe</button>
+      </div>
+
+      <hr>
+
+      <h3>Delegación de eventos</h3>
+      <div id="delegationArea" class="delegation">
+        <button class="item glass-btn">Item 1</button>
+        <button class="item glass-btn">Item 2</button>
+        <button class="item glass-btn">Item 3</button>
+      </div>
+
+      <hr>
+
+      <div class="help">
+        <p>Pulsa "ClickMe" para ver el alert. Usa "Remover evento ClickMe" para quitar el manejador y "Agregar evento ClickMe" para volver a añadirlo. En la sección de Delegación, haz click en cualquier item y el área lo manejará.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejercicio 4 - Reemplazar Elemento</title>
+  <link rel="stylesheet" href="styloss4.css" />
+</head>
+<body>
+  <header class="navbar small">
+    <div class="logo">DOM</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Volver al Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="section card glass-panel">
+      <h2 class="titulo">Ejercicio 4 </h2>
+
+      <div id="areaReemplazo">
+        <div class="bloque">Bloque 1 (primer div)</div>
+        <div class="bloque">Bloque 2</div>
+        <div class="bloque">Bloque 3</div>
+      </div>
+
+      <div class="controls">
+        <button id="reemplazarBtn" class="glass-btn">Reemplazar primer &lt;div&gt;</button>
+        <button id="restaurarBtn" class="glass-btn">Restaurar original</button>
+      </div>
+
+      <hr>
+
+      <div class="help">
+        <p>Al pulsar "Reemplazar primer &lt;div&gt;" se sustituye el primer div dentro de #areaReemplazo por uno nuevo. "Restaurar original" devuelve el estado inicial.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejercicio 6 </title>
+  <link rel="stylesheet" href="styless.css" />
+</head>
+<body>
+  <header class="navbar small">
+    <div class="logo">DOM</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Volver al Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="card glass-panel">
+      <h2 class="titulo">Ejercicio 6 — Estilos dinámicos con DOM</h2>
+
+      <p id="textoDemo">Este texto cambiará sus estilos al usar los botones.</p>
+
+      <div class="controls">
+        <button id="cambiarColor" class="glass-btn">Cambiar color</button>
+        <button id="cambiarFondo" class="glass-btn">Cambiar fondo</button>
+        <button id="cambiarTamaño" class="glass-btn">Aumentar tamaño</button>
+        <button id="resetear" class="glass-btn">Resetear estilos</button>
+      </div>
+
+      <hr>
+
+      <div class="help">
+        <p>Pulsa los botones para modificar dinámicamente los estilos de <code>#textoDemo</code> usando propiedades <code>.style</code> desde el DOM.</p>
+      </div>
+
+      <!-- Gestión de tareas -->
+      <hr>
+      <h3 class="titulo">Gestión de Tareas</h3>
+      <div class="controls">
+        <input type="text" id="tareaInput" placeholder="Escribe una tarea..." />
+        <button id="agregarTarea" class="glass-btn">Agregar tarea</button>
+      </div>
+      <div id="listaTareas"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
